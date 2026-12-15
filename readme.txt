@@ -1,3 +1,10 @@
+/*
+Plugin Name: Auto Free Gift for WooCommerce
+Description: Automatically adds a free gift to the cart.
+Version: 1.1.3
+Author: Mrunal Kulkarni
+*/
+
 === Auto Free Gift for WooCommerce ===
 Tags: woocommerce, free gift, gift, cart, promotion
 Requires at least: 5.8

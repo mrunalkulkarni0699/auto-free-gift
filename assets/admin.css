@@ -1,0 +1,16 @@
+.afg-rules td, .afg-rules th { vertical-align: middle; }
+.afg-rules .afg-col-on  { width: 40px; text-align: center; }
+.afg-rules .afg-col-cond { width: 26%; }
+.afg-rules .afg-col-cond td, .afg-cond { margin-top: 8px; }
+.afg-cond label { display: block; font-size: 12px; color: #50575e; }
+.afg-cond .description { margin: 4px 0 0; }
+.afg-rules .afg-col-gift{ width: 28%; }
+.afg-rules .afg-col-qty { width: 70px; }
+.afg-rules .afg-col-date{ width: 140px; }
+.afg-remove-rule { font-size: 20px; line-height: 1; text-decoration: none; }
+.afg-status { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #f0f0f1; }
+.afg-status-active      { background: #d1f2d9; color: #135e24; }
+.afg-status-scheduled   { background: #e5f0fb; color: #0a4b78; }
+.afg-status-expired,
+.afg-status-disabled    { background: #f0f0f1; color: #50575e; }
+.afg-status-unavailable { background: #fcf0d1; color: #8a5a00; }

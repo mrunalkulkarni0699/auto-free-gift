@@ -2,8 +2,9 @@
 Tags: woocommerce, free gift, gift, cart, promotion
 Requires at least: 5.8
 Requires PHP: 7.4
+Tested up to: 6.9
 Stable tag: 1.1.3
-License: GPLv2 or later
+License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Automatically add a free gift to the WooCommerce cart when configured offer conditions are met.
